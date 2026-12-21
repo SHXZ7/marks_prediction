@@ -5,6 +5,8 @@ import pandas as pd
 from sklearn.preprocessing import StandardScaler, OneHotEncoder
 from src.pipeline.predict_pipeline import CustomData, prediction_pipeline
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 @app.route('/')
